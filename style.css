@@ -1,0 +1,83 @@
+body{
+    margin: 0;
+      padding: 0;
+      width: 100%;
+      background-color: orange;
+      font-family: 'JetBrains Mono', monospace;
+}
+
+   * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+#accent1 {
+      margin: 0;
+      text-align: center;
+      background-color: #242424;
+      width: 100%;
+    }
+
+    #accent2 {
+      background-color: rgb(239, 239, 239);
+      text-align: center;
+      padding: 2%;
+    }
+
+        .boxAccent:hover {
+      background: orange;
+    }
+
+    .boxAccent {
+      background: #444444;
+      padding: 0.5% 0.5%;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      margin: 0 auto;
+      margin-right: 1%;
+      margin-left: 1%;
+      transition: background-color 0.3s ease;
+    }
+
+    #row {
+      display: flex;
+      justify-content: center;
+      /* Content will wrap it the next line if window gets too small */
+      flex-wrap: wrap;
+      text-align: center;
+    }
+
+    #footerAccent {
+      background-color: #444444;
+      padding-top: 2%;
+      padding-bottom: 2%;
+      margin: 0;
+      width: 100%;
+      font-size: small;
+    }
+
+    .photo {
+      width: 100%;
+      height: 200px;
+      border: 5px solid rgb(255, 255, 255);
+      /* This will pink in the photo to the block size. */
+      border-radius: 5%;
+      object-fit: cover;
+    }
+
+    .shrinkPhoto {
+      width: 20%;
+      margin: 0 auto;
+
+    }
+
+    .centerPrettyText {
+      text-align: center;
+      color: black;
+    }
+
+    .verticalSpacing {
+      margin: 2rem 0;
+    }
